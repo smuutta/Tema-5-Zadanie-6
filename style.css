@@ -1,0 +1,37 @@
+body {
+  color: #17314f;
+  background-color: #f7f9fc;
+}
+
+.form-label,
+.card-body,
+.photo-caption {
+  font-size: 0.9rem;
+}
+
+.card {
+  border-color: #dce3eb;
+  border-radius: 0.5rem;
+}
+
+.photo-card {
+  overflow: hidden;
+}
+
+.photo-link {
+  display: block;
+}
+
+.photo-thumbnail {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.photo-caption {
+  display: -webkit-box;
+  min-height: 2.6em;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
